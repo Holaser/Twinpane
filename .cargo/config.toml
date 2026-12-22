@@ -1,0 +1,3 @@
+# Statik CRT: exe, VC++ dagitim paketi olmayan temiz bir Windows'ta da calisir.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static", "-C", "control-flow-guard"]
